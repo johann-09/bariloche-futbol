@@ -1,0 +1,27 @@
+@use "../utilities/variables" as v;
+
+.btn-transparent {
+    display: inline-block;
+    padding: 1rem 1.2rem;
+    background-color: transparent;
+    font-family: v.$f-texto;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ffffff;
+    border: 2px solid #07b477;
+    border-radius: 18px;
+
+    transition: all 0.6s ease;
+
+    &:hover {
+        color: #010c04;
+        background-color: #07b477;
+        box-shadow: 0 0 33px #00B894;
+        transform: translatey(-5px);
+    }
+
+    &:active {
+        transform: translateY(5px);
+        background-color: #068256;
+    }
+}
