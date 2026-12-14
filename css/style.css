@@ -33,7 +33,7 @@ a {
 
 .inicio {
   min-height: 100svh;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.537254902), rgba(0, 0, 0, 0.431372549)), url("../../img/foto-cancha.webp");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.537254902), rgba(0, 0, 0, 0.431372549)), url("../img/foto-cancha.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
